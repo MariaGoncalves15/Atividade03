@@ -1,0 +1,86 @@
+import { StyleSheet } from 'react-native';
+
+export const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#D3D3D3',
+    padding: 20,
+    marginTop: 40,
+  },
+  titulo: {
+    fontSize: 26,
+    fontWeight: 'bold',
+    alignSelf: 'center',
+    marginBottom: 20,
+    color: '#4169E1',
+  },
+  input: {
+    backgroundColor: '#ffffff',
+    padding: 12,
+    borderRadius: 8,
+    marginBottom: 10,
+    borderWidth: 1,
+    borderColor: '#CED4DA',
+  },
+  botao: {
+    backgroundColor: '#4169E1',
+    padding: 12,
+    borderRadius: 8,
+    alignItems: 'center',
+    marginBottom: 20,
+  },
+  botaoTexto: {
+    color: '#ffffff',
+    fontWeight: 'bold',
+    fontSize: 16,
+  },
+  listaCabecalho: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    paddingBottom: 10,
+    marginTop: 10,
+  },
+  listaTitulo: {
+    fontWeight: 'bold',
+    fontSize: 16,
+    color: '#333',
+  },
+  limparTexto: {
+    color: '#FF6B6B',
+    fontWeight: 'bold',
+  },
+  itemLinha: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    backgroundColor: '#FFFFFF',
+    padding: 12,
+    marginBottom: 8,
+    borderRadius: 6,
+    borderWidth: 1,
+    borderColor: '#E0E0E0',
+  },
+  removerTexto: {
+    color: '#FF6B6B',
+    fontSize: 14,
+    fontWeight: '600',
+  },
+  totalBox: {
+    position: 'absolute',
+    bottom: 20,
+    right: 20,
+    backgroundColor: '#5391c7',
+    paddingVertical: 10,
+    paddingHorizontal: 20,
+    borderRadius: 20,
+    shadowColor: '#000',
+    shadowOpacity: 0.1,
+    shadowOffset: { width: 0, height: 2 },
+    shadowRadius: 4,
+    elevation: 4,
+  },
+  totalTexto: {
+    fontWeight: 'bold',
+    fontSize: 16,
+    color: '#333',
+  },
+});
